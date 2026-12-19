@@ -6,8 +6,8 @@
 
 @theme {
   /* Generated accent color palettes. */
-  --color-accent-200: oklch(0.8339 0.1597 149.25);
-  --color-accent-600: oklch(0.773 0.1757 149.3352);
+  --color-accent-200: oklch(0.3609 0.0591 191.51);
+  --color-accent-600: oklch(0.5 0.08 191.51);
   /* Generated gray color palettes. */
   --color-gray-800: oklch(0.2611 0.002 144.75);
   --color-gray-900: oklch(0.2097 0.002 144.75);
