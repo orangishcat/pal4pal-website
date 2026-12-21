@@ -6,6 +6,9 @@ const biographies: Record<string, string[]> = {
     "Alex has been participating in various math competitions since 6th grade. In 2023, he qualified for the Mathcounts Nationals Countdown Round and also received a full score on AMC10 in 2023 and 2024. Additionally, he has placed third in the BMT Algebra Round and fifth in the SMT Geometry Round. His awards in math olympiads include JMO honor roll, and 3rd place in the 2024 COMC international group. In addition to math contests, he has received a silver award in USAPHO and achieved USACO Gold Rank.",
     "Aside from math, his hobbies include sports like skiing and skating since he enjoys the thrill of raw speed. Skiing in Lake Tahoe with his friends & family is always the highlight of the winter season for Alex.",
   ],
+  "Timothy Liu": [
+    "Timothy is a passionate programmer who has been coding in various languages and frameworks since he was 6. Aside from programming, he enjoys cross country running, hiking, playing piano, and playing video games.",
+  ],
   "Tianlin Liu": [
     "Tianlin (Jessica) is a 11th grader at Lynbrook High School in California. Her math journey began in middle school, and she became an AIME qualifier in 7th grade. She actively participates in math competitions and has earned awards in contests such as BMT, SMT, Purple Comet, and InteGIRLS. Passionate about giving back to the math community, she volunteers with Pal4Pal and is involved in both the MMT program and Lynbrook’s math club.",
     "In her free time, she enjoys drawing, playing soccer, and spending time in nature. A geometry enthusiast, she loves how it beautifully blends math and art.",
@@ -62,9 +65,11 @@ const biographies: Record<string, string[]> = {
   ],
 };
 
-export const teamMembers = volunteerSlides.map(({ image, title, subtitle }) => ({
-  image,
-  title,
-  gradeLevel: subtitle,
-  biography: biographies[title],
-}));
+export const teamMembers = volunteerSlides.map(
+  ({ image, title, subtitle }) => ({
+    image,
+    title,
+    gradeLevel: subtitle,
+    biography: biographies[title],
+  }),
+);
