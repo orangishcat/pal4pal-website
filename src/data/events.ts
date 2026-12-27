@@ -32,4 +32,4 @@ export const donationSlides = [
     title: "San Francisco Math Circle",
     description: ["USAPhO qualifier", "SMT honors", "AMC8 book contributor"],
   },
-]];
+];];
