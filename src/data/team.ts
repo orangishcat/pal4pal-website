@@ -54,6 +54,8 @@ export const volunteerSlides = [
     description: [
       "AIME qualifier since seventh grade",
       "BMT, SMT, InteGIRLS awards",
+      "MPfG Gold Medalist",
+      "AMM Bronze Medalist",
     ],
   },
   {
