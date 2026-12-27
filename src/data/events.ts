@@ -19,20 +19,17 @@ import portrait15 from "../assets/team/jonathan-yu.avif";
 export const donationSlides = [
   {
     image: portrait0,
-    title: "2026 Salvation Army Winter Holiday Drive",
-    description: "On December 19, we donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive.",
+    title: "Salvation Army Winter Holiday Drive",
+    description: "We donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive.",
   },
   {
     image: portrait1,
-    title: "Tianlin Liu",
-    description: [
-      "AIME qualifier since seventh grade",
-      "BMT, SMT, InteGIRLS awards",
-    ],
+    title: "Alum Rock Union School District",
+    description: ,
   },
   {
     image: portrait2,
-    title: "Yunfei (Steven) Xia",
+    title: "San Francisco Math Circle",
     description: ["USAPhO qualifier", "SMT honors", "AMC8 book contributor"],
   },
 ];
