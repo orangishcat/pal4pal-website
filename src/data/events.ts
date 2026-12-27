@@ -14,56 +14,57 @@ export const donationSlides = [
   {
     image: image1,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image2,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image3,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image4,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image5,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image6,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image7,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image8,
     title: "Salvation Army Winter Holiday Drive",
+    description: ["f"],
   },
   {
     image: image9,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image10,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
   {
     image: image11,
     title: "Salvation Army Winter Holiday Drive",
-    description: [""],
+    description: ["f"],
   },
 ];
 
