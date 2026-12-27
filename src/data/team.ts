@@ -17,7 +17,7 @@ import portrait14 from "../assets/team/kennan-suen.avif";
 import portrait15 from "../assets/team/jonathan-yu.avif";
 
 const gradeLevels: Record<string, string> = {
-  "Alex Zhan": "Junior, Founder",
+  "Alex Zhan": "Junior, Officer",
   "Timothy Liu": "Junior, Website Maintainer",
   "Tianlin Liu": "Junior, Officer",
   "Yunfei (Steven) Xia": "Junior, Officer",
