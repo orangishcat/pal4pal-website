@@ -19,14 +19,8 @@ import portrait15 from "../assets/team/jonathan-yu.avif";
 export const donationSlides = [
   {
     image: portrait0,
-    title: "Alex Z",
-    description: [
-      "MathCounts Nationals Countdown Round",
-      "Full score on AMC10 2023 and 2024",
-      "JMO Honor Roll",
-      "USACO Gold",
-      "USAPHO Silver",
-    ],
+    title: "2026 Salvation Army Winter Holiday Drive",
+    description: "On December 19, we donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive.",
   },
   {
     image: portrait1,
@@ -40,112 +34,5 @@ export const donationSlides = [
     image: portrait2,
     title: "Yunfei (Steven) Xia",
     description: ["USAPhO qualifier", "SMT honors", "AMC8 book contributor"],
-  },
-  {
-    image: portrait3,
-    title: "Catherine J",
-    description: ["Geometry enthusiast"],
-  },
-  {
-    image: portrait4,
-    title: "Franklin Zhou",
-    description: ["Four AIME appearances", "AMC10 DHR"],
-  },
-  {
-    image: portrait5,
-    title: "Charlie Huang",
-    description: ["Four AIME qualifications", "AMC8/10 DHR", "TKA coach"],
-  },
-  {
-    image: portrait6,
-    title: "Eric Shu",
-    description: [
-      "Four AIME qualifications",
-      "ARML national runner-up team",
-      "BMmT winning team",
-    ],
-  },
-  {
-    image: portrait7,
-    title: "Samuel Li",
-    description: ["Multiple AIME qualifications", "Teaching since sixth grade"],
-  },
-  {
-    image: portrait8,
-    title: "Derek Hu",
-    description: [
-      "Two AIME qualifications",
-      "AMC10 DHR",
-      "2023 AlphaStar scholarship",
-    ],
-  },
-  {
-    image: portrait9,
-    title: "Eric Zou",
-    description: [
-      "2025 MOP attendee",
-      "USAMO 2024–25 qualifier",
-      "USAPhO bronze",
-      "Perfect AMC12",
-    ],
-  },
-  {
-    image: portrait10,
-    title: "Andy Liu",
-    description: [
-      "JMO honors",
-      "USAPhO bronze",
-      "National Science Bowl champion team",
-    ],
-  },
-  {
-    image: portrait11,
-    title: "Yichen Wu",
-    description: [
-      "California MATHCOUNTS national representative",
-      "AMC8/10 DHR",
-      "ARML elite team",
-    ],
-  },
-  {
-    image: portrait12,
-    title: "Justin Kim",
-    description: [
-      "MATHCOUNTS national champion",
-      "Perfect AMC8/10/12",
-      "USAJMO honorable mention",
-    ],
-  },
-  {
-    image: portrait13,
-    title: "Vincent Huang",
-    description: [
-      "Perfect AMC8",
-      "AMC10 DHR",
-      "10th, Northern California MATHCOUNTS",
-    ],
-  },
-  {
-    image: portrait14,
-    title: "Kennan Suen",
-    description: [
-      "Four AIME qualifications",
-      "AMC10 DHR",
-      "Eighth, BMT geometry",
-    ],
-  },
-  {
-    image: portrait15,
-    title: "Jonathan Yu",
-    description: [
-      "USAJMO honors",
-      "2026 MATHCOUNTS quarterfinalist",
-      "2025 BMT general winner",
-    ],
-  },
-  {
-    image: portraitTimmy,
-    title: "Timothy Liu",
-    description: ["Maintains the website", "Is bad at math"],
   },
 ];
