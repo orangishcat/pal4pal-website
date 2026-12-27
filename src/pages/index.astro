@@ -8,6 +8,7 @@ import aime from "../assets/aime.avif";
 import ImageCarousel from "../components/ImageCarousel.astro";
 
 import { volunteerSlides } from "../data/team";
+import { donationSlides } from "../data/events";
 import { withBase } from "../utils/url";
 ---
 
@@ -41,7 +42,7 @@ import { withBase } from "../utils/url";
           <h2 class="text-3xl text-slate-900 font-bold text-center md:text-4xl">
             Giving back to the community
           </h2>
-          <ImageCarousel slides={volunteerSlides} label="Student volunteers" />
+          <ImageCarousel slides={donationSlides} label="donations" />
         </div>
       </div>
     </div>
