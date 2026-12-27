@@ -46,6 +46,7 @@ export const volunteerSlides = [
       "Qualified for MOP 2026",
       "USACO Gold",
       "USAPHO Silver",
+      "2026 AMM Silver Medalist",
     ],
   },
   {
