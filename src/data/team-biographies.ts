@@ -21,7 +21,7 @@ const biographies: Record<string, string[]> = {
     "Catherine is a 11th grader at Lynbrook High School. She enjoys problem solving, especially geometry problems. In addition to math, Catherine enjoys ballet and reading about history.",
   ],
   "Franklin Zhou": [
-    "Franklin is a junior in Los Gatos High School. He is a four-time AIME participant and has earned the Distinguished Honor Roll in the AMC 10. Though still passionate about math, Franklin enjoys helping others improve at math while keeping the experience enjoyable, while also hoping to change the way competition math students are viewed.",
+    "Franklin is a junior in Los Gatos High School. He is a four-time AIME participant and has earned the Distinguished Honor Roll in the AMC 10. He has also earned the 2026 JMO Honors award as well as a bronze medal at the 2026 AMM. In addition, he works as a math instructor at Alpha Star Academy and as the Fisher Middle School Mathcounts Team Coach. Though still passionate about math, Franklin enjoys helping others improve at math while keeping the experience enjoyable, while also hoping to change the way competition math students are viewed.",
   ],
   "Zhoulei (Charlie) Huang": [
     "Charlie is a 10th grader at The King’s Academy (TKA), and he is a coach and math tournament co-director for the TKA Junior High Math Team. He is also a volunteer with Pal4Pal, where he began his journey in math tutoring. He has been passionate about math for as long as he can remember and started competing in math contests in 4th grade. Since 5th grade, he has qualified for the AIME six times and also earned Distinguished Honor Roll recognition in both the AMC 8 and AMC 10.",
