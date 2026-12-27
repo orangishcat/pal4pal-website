@@ -94,7 +94,7 @@ export const volunteerSlides = [
     image: portrait8,
     title: "Derek Hu",
     description: [
-      "Two AIME qualifications",
+      "4-time AIME qualifier",
       "AMC10 DHR",
       "2023 AlphaStar scholarship",
     ],
