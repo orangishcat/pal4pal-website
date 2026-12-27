@@ -14,57 +14,57 @@ export const donationSlides = [
   {
     image: image5,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image2,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image3,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image4,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image1,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image11,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image7,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image8,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image10,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image9,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
     image: image6,
     title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Volunteers Shopping for Holiday Gifts"],
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
 ];
 
