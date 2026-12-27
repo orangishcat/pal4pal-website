@@ -71,7 +71,7 @@ export const volunteerSlides = [
   {
     image: portrait4,
     title: "Franklin Zhou",
-    description: ["Four AIME appearances", "AMC10 DHR"],
+    description: ["Four AIME appearances", "AMC10 DHR", "2026 JMO Honors", "2026 AMM Bronze Medalist", "Alpha Star Math Instructor", "Fisher Middle School Mathcounts Team Coach"],
   },
   {
     image: portrait5,
