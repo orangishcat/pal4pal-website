@@ -20,16 +20,20 @@ export const donationSlides = [
   {
     image: portrait0,
     title: "Salvation Army Winter Holiday Drive",
-    description: "We donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive.",
+    description: [
+      "We donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive."
+    ],
   },
   {
     image: portrait1,
     title: "Alum Rock Union School District",
-    description: "fds",
+    description: [
+      "fdsadsf
+    ],
   },
   {
     image: portrait2,
     title: "San Francisco Math Circle",
     description: ["USAPhO qualifier", "SMT honors", "AMC8 book contributor"],
   },
-];];
+];
