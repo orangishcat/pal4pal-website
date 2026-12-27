@@ -43,7 +43,7 @@ export const volunteerSlides = [
     description: [
       "MathCounts Nationals Countdown Round",
       "Full score on AMC10 2023 and 2024",
-      "JMO Honor Roll",
+      "Qualified for MOP 2026",
       "USACO Gold",
       "USAPHO Silver",
     ],
