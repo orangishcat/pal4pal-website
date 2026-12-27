@@ -44,9 +44,9 @@ export const volunteerSlides = [
       "MathCounts Nationals Countdown Round",
       "Full score on AMC10 2023 and 2024",
       "Qualified for MOP 2026",
+      "2026 AMM Silver Medalist",
       "USACO Gold",
       "USAPHO Silver",
-      "2026 AMM Silver Medalist",
     ],
   },
   {
