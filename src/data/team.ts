@@ -73,8 +73,8 @@ export const volunteerSlides = [
   },
   {
     image: portrait5,
-    title: "Charlie Huang",
-    description: ["Four AIME qualifications", "AMC8/10 DHR", "TKA coach"],
+    title: "Zhoulei (Charlie) Huang",
+    description: ["Six AIME qualifications", "AMC8/10 DHR", "BMT 2025 Discrete, 9th place", "ARML SFBA elite team", "TKA coach and tournament co-director", "TKA Knightshine Choir Pianist"],
   },
   {
     image: portrait6,
