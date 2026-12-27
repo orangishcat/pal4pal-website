@@ -1,37 +1,59 @@
-import portrait0 from "../assets/team/alex-zhan.avif";
-import portraitTimmy from "../assets/team/timmy.avif";
-import portrait1 from "../assets/team/tianlin-liu.avif";
-import portrait2 from "../assets/team/yunfei-xia.avif";
-import portrait3 from "../assets/team/catherine-j.avif";
-import portrait4 from "../assets/team/franklin-zhou.avif";
-import portrait5 from "../assets/team/charlie-huang.avif";
-import portrait6 from "../assets/team/eric-shu.avif";
-import portrait7 from "../assets/team/samuel-li.avif";
-import portrait8 from "../assets/team/derek-hu.avif";
-import portrait9 from "../assets/team/eric-zou.avif";
-import portrait10 from "../assets/team/andy-liu.avif";
-import portrait11 from "../assets/team/yichen-wu.avif";
-import portrait12 from "../assets/team/justin-kim.avif";
-import portrait13 from "../assets/team/vincent-huang.avif";
-import portrait14 from "../assets/team/kennan-suen.avif";
-import portrait15 from "../assets/team/jonathan-yu.avif";
+import image1 from "../assets/events/image1.avif";
+import image2 from "../assets/events/image2.avif";
+import image3 from "../assets/events/image3.avif";
+import image4 from "../assets/events/image4.avif";
+import image5 from "../assets/events/image5.avif";
+import image6 from "../assets/events/image6.avif";
+import image7 from "../assets/events/image7.avif";
+import image8 from "../assets/events/image8.avif";
+import image9 from "../assets/events/image9.avif";
+import image10 from "../assets/events/image10.avif";
+import image11 from "../assets/events/image11.avif";
 
 export const donationSlides = [
   {
-    image: portrait0,
+    image: image1,
     title: "Salvation Army Winter Holiday Drive",
-    description: [
-      "We donated toys to the Salvation Army Holiday Drive, supporting communities in Boston, Northern California, Southern California, and Nevada. At Pal4Pal, we believe in the importance of giving back to our communities and helping provide essential resources to those in need. We recognize that access to basic necessities is a fundamental foundation for education and that every student deserves the opportunity to learn and thrive."
-    ],
   },
   {
-    image: portrait1,
-    title: "Alum Rock Union School District",
-    description: ["fdsadsf"],
+    image: image2,
+    title: "Salvation Army Winter Holiday Drive",
   },
   {
-    image: portrait2,
-    title: "San Francisco Math Circle",
-    description: ["USAPhO qualifier", "SMT honors", "AMC8 book contributor"],
+    image: image3,
+    title: "Salvation Army Winter Holiday Drive",
   },
+  {
+    image: image4,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image5,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image6,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image7,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image8,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image9,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image10,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  {
+    image: image11,
+    title: "Salvation Army Winter Holiday Drive",
+  },
+  
 ];
