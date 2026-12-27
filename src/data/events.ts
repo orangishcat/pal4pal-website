@@ -18,7 +18,7 @@ export const donationSlides = [
   },
 ];
 
-<!--
+/*
 export const donationSlides = [
   {
     image: image1,
@@ -65,4 +65,4 @@ export const donationSlides = [
     title: "Salvation Army Winter Holiday Drive",
   },
 ];
--->
+*/
