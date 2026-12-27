@@ -48,7 +48,7 @@ const biographies: Record<string, string[]> = {
     "He was honored to represent California as a member of the national MATHCOUNTS team in 2024, and he was part of the SFBA elite team for ARML 2025. Outside of competitions, he volunteers with Pal4Pal to help others explore fascinating and fun topics in math. In his free time, he enjoys coding, playing chess and piano, and camping.",
   ],
   "Justin Kim": [
-    "Justin is currently a freshman at Miller Middle School and has participated in numerous mathematics competitions over the past few years. He competed in the MathCounts National Countdown Round for two consecutive years and won the MathCounts National Championship this year. He has also earned perfect scores on the AMC 8, AMC 10, and AMC 12 exams. In addition, Justin qualified for the AIME three times and was invited to take the USAJMO twice, earning an Honorable Mention this year.",
+    "Justin is currently a freshman at Lynbrook High and has participated in numerous mathematics competitions over the past few years. He competed in the MathCounts National Countdown Round for two consecutive years and won the MathCounts National Championship this year. He has also earned perfect scores on the AMC 8, AMC 10, and AMC 12 exams. In addition, Justin qualified for the AIME three times and was invited to take the USAJMO twice, earning an Honorable Mention this year.",
     "Outside of competition math, Justin enjoys playing the clarinet and studying physics. He sees Pal4Pal as a great chance to give back his passion for math to his community and looks forward to introducing students to captivating topics in mathematics.",
   ],
   "Vincent Huang": [
