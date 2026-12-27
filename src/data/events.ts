@@ -36,7 +36,7 @@ const gradeLevels: Record<string, string> = {
   "Jonathan Yu": "7th Grade, Problem writer",
 };
 
-export const volunteerSlides = [
+export const donationSlides = [
   {
     image: portrait0,
     title: "Alex Zhan",
