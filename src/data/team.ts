@@ -23,7 +23,7 @@ const gradeLevels: Record<string, string> = {
   "Yunfei (Steven) Xia": "Junior, Officer",
   "Catherine J": "Junior, Officer",
   "Franklin Zhou": "Junior, Officer",
-  "Charlie Huang": "Sophomore, Officer",
+  "Zhoulei (Charlie) Huang": "Sophomore, Officer",
   "Eric Shu": "Sophomore, Officer",
   "Samuel Li": "Sophomore, Officer",
   "Derek Hu": "Sophomore, Officer",
