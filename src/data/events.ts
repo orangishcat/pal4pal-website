@@ -16,30 +16,10 @@ import portrait13 from "../assets/team/vincent-huang.avif";
 import portrait14 from "../assets/team/kennan-suen.avif";
 import portrait15 from "../assets/team/jonathan-yu.avif";
 
-const gradeLevels: Record<string, string> = {
-  "Alex Zhan": "Junior, Founder",
-  "Timothy Liu": "Junior, Website Maintainer",
-  "Tianlin Liu": "Junior, Problem writer",
-  "Yunfei (Steven) Xia": "Junior, Problem writer",
-  "Catherine J": "Junior, Problem writer",
-  "Franklin Zhou": "Junior, Problem writer",
-  "Charlie Huang": "Sophomore, Problem writer",
-  "Eric Shu": "Sophomore, Problem writer",
-  "Samuel Li": "Sophomore, Problem writer",
-  "Derek Hu": "Sophomore, Problem writer",
-  "Eric Zou": "Sophomore, Problem writer",
-  "Andy Liu": "Sophomore, Problem writer",
-  "Yichen Wu": "Freshman, Problem writer",
-  "Justin Kim": "Freshman, Problem writer",
-  "Vincent Huang": "8th Grade, Problem writer",
-  "Kennan Suen": "7th Grade, Problem writer",
-  "Jonathan Yu": "7th Grade, Problem writer",
-};
-
 export const donationSlides = [
   {
     image: portrait0,
-    title: "Alex Zhan",
+    title: "Alex Z",
     description: [
       "MathCounts Nationals Countdown Round",
       "Full score on AMC10 2023 and 2024",
@@ -168,4 +148,4 @@ export const donationSlides = [
     title: "Timothy Liu",
     description: ["Maintains the website", "Is bad at math"],
   },
-].map((slide) => ({ ...slide, subtitle: gradeLevels[slide.title] }));
+];
