@@ -25,7 +25,7 @@ export const donationSlides = [
   {
     image: portrait1,
     title: "Alum Rock Union School District",
-    description: ,
+    description: "fds",
   },
   {
     image: portrait2,
