@@ -17,6 +17,11 @@ export const donationSlides = [
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
+    image: image1,
+    title: "Salvation Army Winter Holiday Drive",
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
+  },
+  {
     image: image2,
     title: "Salvation Army Winter Holiday Drive",
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
@@ -32,12 +37,12 @@ export const donationSlides = [
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
-    image: image1,
+    image: image11,
     title: "Salvation Army Winter Holiday Drive",
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
   {
-    image: image11,
+    image: image10,
     title: "Salvation Army Winter Holiday Drive",
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
@@ -48,11 +53,6 @@ export const donationSlides = [
   },
   {
     image: image8,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image10,
     title: "Salvation Army Winter Holiday Drive",
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
