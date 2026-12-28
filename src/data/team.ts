@@ -123,9 +123,13 @@ export const volunteerSlides = [
     image: portrait10,
     title: "Andy Liu",
     description: [
-      "JMO honors",
+      "USA IMO TST Invitee",
+      "MOP Participant",
+      "USACO Gold",
       "USAPhO bronze",
       "National Science Bowl champion team",
+      "Mathcounts National Contestant",
+      "Perfect Score on AMC8/10",
     ],
   },
   {
