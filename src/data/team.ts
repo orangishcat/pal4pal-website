@@ -43,7 +43,7 @@ export const volunteerSlides = [
     image: portrait0,
     title: "Alex Zhan",
     description: [
-      "MathCounts Nationals Countdown Round",
+      "MathCounts Nationals CDR Semifinalist",
       "Full score on AMC10 2023 and 2024",
       "Qualified for MOP 2026",
       "2026 AMM Silver Medalist",
