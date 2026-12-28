@@ -88,7 +88,7 @@ export const volunteerSlides = [
       "MOP Participant",
       "USAMO Award",
       "AMC 8/10/12 DHR",
-      "ARML Top 20 Individual"
+      "ARML Top 20 Individual",
       "USACO Gold",
     ],
   },
