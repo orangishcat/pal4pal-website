@@ -28,7 +28,7 @@ const biographies: Record<string, string[]> = {
     "In 2024, he placed in the top 10 in the BMT General Round and the Math League National, and was selected to join one of the SFBA elite teams for the ARML 2025. In 2025, he placed ninth in the BMT Discrete round. Beyond math, he enjoys science, coding, music, and exploring cities and neighborhoods through Google Maps. He is also a TKA Knightshine Choir Pianist.",
   ],
   "Eric Shu": [
-    "Eric is a sophomore in the Bay Area who is passionate about sharing his love of math. He has participated in numerous math competitions through the years, earning many awards and medals including DHR (top 1%) on the AMC 10 and AMC 8, 4x times AIME qualifier, and achieving top places such as SMT, MathCounts, 1st place team at BMmT, and 2nd place team at ARML National, and etc. In his spare time, he enjoys creating math problems and designing contests.",
+    "Eric is a sophomore in the Bay Area who is passionate about sharing his love of math. He has competed in math competitions since 6th grade, and what started as solving problems for fun has grown into a deep appreciation for the creativity and elegance behind them. He qualified for the prestigious MOP program in 2026, and has earned USAMO awards, DHR on AMC 12/10/8, and awards at ARML, BMT, and SMT. In his spare time, he enjoys designing lecture notes for his school’s math club and writing problems for several math contests.",
     "Outside of math, Eric enjoys coding, reading, and fencing — a sport he appreciates for its unique blend of mental strategy and physical agility.",
   ],
   "Samuel Li": [
