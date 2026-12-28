@@ -100,7 +100,7 @@ export const volunteerSlides = [
   {
     image: portrait16,
     title: "Xiaohan (Jane) Liu",
-    description: ["REC Drones Regionals & All-Service National Qualifier"],
+    description: ["REC Drones Regionals & All-Service National Qualifier", "Calculus enthusiast"],
   },
   {
     image: portrait8,
