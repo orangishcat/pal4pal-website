@@ -34,6 +34,9 @@ const biographies: Record<string, string[]> = {
   "Samuel Li": [
     "Samuel is a sophomore at Troy High School. He has qualified for AIME several times and been teaching nonprofit since sixth grade. He is enthusiastic about learning higher maths like group theory and topology, especially its beauty and connections with each other. He also prefers solving olympiad problems in combinatorics and number theory. He enjoys swimming, playing chess, solving puzzles, and reading fiction, and is also involved in basketball and NJROTC.",
   ],
+  "Xiaohan (Jane) Liu": [
+    "Xiaohan(Jane) is a sophomore at Troy High School. She first got interested in STEM when she was 8, and especially enjoys solving problems from different angles. Jane also took part in the Pioneer research program, where she studied about Computer Security. Through Pal4Pal, she hopes to inspire younger students, share a love of problem solving, and help make STEM learning more accessible and enjoyable for everyone.Besides volunteering at Pal4Pal, she is involved in NJROTC, Drones, and Stellar Xplorers. Outside of academics, Jane  enjoys reading and horse riding.",
+  ],
   "Derek Hu": [
     "Derek is a sophomore at Lynbrook High School. He is interested in STEM and math is his favorite subject. He is a four-time AIME qualifier and has gotten a Distinguished Honor Roll on the AMC10. He is a winner of the 2023 AlphaStar Kent Merryfield Scholarship. He has been volunteering in teaching kids math since he was a 6th grader. He enjoys teaching and finds it rewarding. In his spare time, Derek likes reading, running, and playing the piano.",
   ],
