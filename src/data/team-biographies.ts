@@ -52,7 +52,7 @@ const biographies: Record<string, string[]> = {
     "Outside of competition math, Justin enjoys playing the clarinet and studying physics. He sees Pal4Pal as a great chance to give back his passion for math to his community and looks forward to introducing students to captivating topics in mathematics.",
   ],
   "Vincent Huang": [
-    "Vincent is an 8th Grader at the Basis Independent Silicon Valley. He has a strong passion for Math and STEM. Vincent won 2025 AMC 10 DHR. In 2026, Vincent won the 10th place in the Northern California Mathcounts State, the 13th place in BmMT, the Honorable Mention in online SMT Algebra, the Honorable Mention in Bay Area Math Olympiad 8, and full score in AMC8. Vincent loved to work with the Basis Math Team to win the second place in Team Round, and 6th place Overall Team in 2026 BmMT.",
+    "Vincent is an 8th Grader at the Basis Independent Silicon Valley. He has a strong passion for Math and STEM. Vincent won 2025 AMC 10 DHR. In 2026, Vincent won the 10th place in the Northern California Mathcounts State, the 13th place in BmMT, the Honorable Mention in online SMT Algebra, the Honorable Mention in Bay Area Math Olympiad 8, and full score in AMC8. He has also continuously qualified for AIME since 6th grade. Vincent loved to work with the Basis Math Team to win the second place in Team Round, and 6th place Overall Team in 2026 BmMT.",
     "As well as the 5th place in Power round, the 4th place in Team round, and the 5th place Overall Team in 2026 Online SMT. Outside of Math competitions, Vincent enjoys teaching math, playing volleyball and violin.",
   ],
   "Kennan Suen": [
