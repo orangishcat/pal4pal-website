@@ -9,6 +9,8 @@ import image8 from "../assets/events/image8.avif";
 import image9 from "../assets/events/image9.avif";
 import image10 from "../assets/events/image10.avif";
 import image11 from "../assets/events/image11.avif";
+import image12 from "../assets/events/image12.avif";
+import image13 from "../assets/events/image13.avif";
 
 export const donationSlides = [
   {
@@ -23,6 +25,16 @@ export const donationSlides = [
   },
   {
     image: image2,
+    title: "Salvation Army Winter Holiday Drive",
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
+  },
+  {
+    image: image12,
+    title: "Salvation Army Winter Holiday Drive",
+    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
+  },
+  {
+    image: image13,
     title: "Salvation Army Winter Holiday Drive",
     description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
   },
