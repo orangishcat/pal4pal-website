@@ -15,6 +15,7 @@ import portrait12 from "../assets/team/justin-kim.avif";
 import portrait13 from "../assets/team/vincent-huang.avif";
 import portrait14 from "../assets/team/kennan-suen.avif";
 import portrait15 from "../assets/team/jonathan-yu.avif";
+import portrait16 from "../assets/team/jane-liu.avif"
 
 const gradeLevels: Record<string, string> = {
   "Alex Zhan": "Junior, Officer",
@@ -26,6 +27,7 @@ const gradeLevels: Record<string, string> = {
   "Zhoulei (Charlie) Huang": "Sophomore, Officer",
   "Eric Shu": "Sophomore, Officer",
   "Samuel Li": "Sophomore, Officer",
+  "Xiaohan (Jane) Liu": "Sophomore, Officer",
   "Derek Hu": "Sophomore, Officer",
   "Eric Zou": "Sophomore, Officer",
   "Andy Liu": "Sophomore, Officer",
@@ -92,6 +94,11 @@ export const volunteerSlides = [
     image: portrait7,
     title: "Samuel Li",
     description: ["Multiple AIME qualifications", "Teaching since sixth grade"],
+  },
+  {
+    image: portrait16,
+    title: "Xiaohan (Jane) Liu",
+    description: ["blank...tbd"],
   },
   {
     image: portrait8,
