@@ -44,7 +44,7 @@ export const volunteerSlides = [
     title: "Alex Zhan",
     description: [
       "MathCounts Nationals CDR Semifinalist",
-      "Full score on AMC10 2023 and 2024",
+      "Perfect Score on AMC8/10",
       "Qualified for MOP 2026",
       "2026 AMM Silver Medalist",
       "USACO Gold",
