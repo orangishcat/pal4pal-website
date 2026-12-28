@@ -144,8 +144,10 @@ export const volunteerSlides = [
     title: "Vincent Huang",
     description: [
       "Perfect AMC8",
-      "AMC10 DHR",
       "10th, Northern California MATHCOUNTS",
+      "AMC10 DHR",
+      "AIME qualifier since 6th grade",
+      "2026 BmMT 13th Place",
     ],
   },
   {
