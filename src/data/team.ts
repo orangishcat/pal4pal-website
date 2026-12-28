@@ -98,7 +98,7 @@ export const volunteerSlides = [
   {
     image: portrait16,
     title: "Xiaohan (Jane) Liu",
-    description: ["blank...tbd"],
+    description: ["blank"],
   },
   {
     image: portrait8,
