@@ -85,9 +85,11 @@ export const volunteerSlides = [
     image: portrait6,
     title: "Eric Shu",
     description: [
-      "Four AIME qualifications",
-      "ARML national runner-up team",
-      "BMmT winning team",
+      "MOP Participant",
+      "USAMO Award",
+      "AMC 8/10/12 DHR",
+      "ARML Top 20 Individual"
+      "USACO Gold",
     ],
   },
   {
