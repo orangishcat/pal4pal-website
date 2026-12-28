@@ -113,7 +113,7 @@ export const volunteerSlides = [
     image: portrait9,
     title: "Eric Zou",
     description: [
-      "2025 MOP attendee",
+      "2025 and 2026 MOP attendee",
       "USAMO 2024–25 qualifier",
       "USAPhO bronze",
       "Perfect AMC12",
