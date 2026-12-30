@@ -18,7 +18,7 @@ const biographies: Record<string, string[]> = {
     "Besides volunteering at Pal4Pal, he is involved in Mustang Math, Lynbrook Math Club, and contributed to an AMC8 book with Stellar Learning. Outside of academics, he enjoys flying his drones, playing Go, and spending time with his friends.",
   ],
   "Catherine J": [
-    "Catherine is a 11th grader at Lynbrook High School. She enjoys problem solving, especially geometry problems. In addition to math, Catherine enjoys ballet and reading about history.",
+    "Catherine is a junior at Lynbrook High School, where she serves as an officer of the math club. She enjoys problem solving, especially geometry and combinatorics problems. She has qualified for AIME through both AMC 10 and AMC12. Outside of math, Catherine reads history, plays piano, and trains as a pre-professional ballet dancer.",
   ],
   "Franklin Zhou": [
     "Franklin is a junior in Los Gatos High School. He is a four-time AIME participant and has earned the Distinguished Honor Roll in the AMC 10. He has also earned the 2026 JMO Honors award as well as a bronze medal at the 2026 AMM. In addition, he works as a math instructor at Alpha Star Academy and as the Fisher Middle School Mathcounts Team Coach. Though still passionate about math, Franklin enjoys helping others improve at math while keeping the experience enjoyable, while also hoping to change the way competition math students are viewed.",
