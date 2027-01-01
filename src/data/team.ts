@@ -15,7 +15,7 @@ import portrait12 from "../assets/team/justin-kim.avif";
 import portrait13 from "../assets/team/vincent-huang.avif";
 import portrait14 from "../assets/team/kennan-suen.avif";
 import portrait15 from "../assets/team/jonathan-yu.avif";
-import portrait16 from "../assets/team/jane-liu.avif"
+import portrait16 from "../assets/team/jane-liu.avif";
 
 const gradeLevels: Record<string, string> = {
   "Alex Zhan": "Junior, Officer & Website Maintainer",
@@ -52,6 +52,14 @@ export const volunteerSlides = [
     ],
   },
   {
+    image: portraitTimmy,
+    title: "Timothy Liu",
+    description: [
+      "Creator and main developer of Pal4Pal's website",
+      "USACO Silver",
+    ],
+  },
+  {
     image: portrait1,
     title: "Tianlin Liu",
     description: [
@@ -74,12 +82,26 @@ export const volunteerSlides = [
   {
     image: portrait4,
     title: "Franklin Zhou",
-    description: ["Four AIME appearances", "AMC10 DHR", "2026 JMO Honors", "2026 AMM Bronze Medalist", "Alpha Star Math Instructor", "Fisher Middle School Mathcounts Team Coach"],
+    description: [
+      "Four AIME appearances",
+      "AMC10 DHR",
+      "2026 JMO Honors",
+      "2026 AMM Bronze Medalist",
+      "Alpha Star Math Instructor",
+      "Fisher Middle School Mathcounts Team Coach",
+    ],
   },
   {
     image: portrait5,
     title: "Zhoulei (Charlie) Huang",
-    description: ["Six AIME qualifications", "AMC8/10 DHR", "9th place BMT 2025 Discrete", "ARML SFBA elite team", "TKA coach and tournament co-director", "TKA Knightshine Choir Pianist"],
+    description: [
+      "Six AIME qualifications",
+      "AMC8/10 DHR",
+      "9th place BMT 2025 Discrete",
+      "ARML SFBA elite team",
+      "TKA coach and tournament co-director",
+      "TKA Knightshine Choir Pianist",
+    ],
   },
   {
     image: portrait6,
@@ -100,7 +122,10 @@ export const volunteerSlides = [
   {
     image: portrait16,
     title: "Xiaohan (Jane) Liu",
-    description: ["REC Drones Regionals & All-Service National Qualifier", "Calculus enthusiast"],
+    description: [
+      "REC Drones Regionals & All-Service National Qualifier",
+      "Calculus enthusiast",
+    ],
   },
   {
     image: portrait8,
@@ -180,10 +205,5 @@ export const volunteerSlides = [
       "2026 MATHCOUNTS quarterfinalist",
       "2025 BMT general winner",
     ],
-  },
-  {
-    image: portraitTimmy,
-    title: "Timothy Liu",
-    description: ["Maintains the website", "Is bad at math"],
   },
 ].map((slide) => ({ ...slide, subtitle: gradeLevels[slide.title] }));
