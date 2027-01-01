@@ -2,7 +2,7 @@
 import Layout from "../components/Layout.astro";
 import Button from "../components/Button.astro";
 import Img from "../components/Img.astro";
-import placeholder from "../assets/placeholder.jpg";
+import image5 from "../assets/events/image5.avif";
 import homepage from "../assets/hero.avif";
 import aime from "../assets/aime.avif";
 import ImageCarousel from "../components/ImageCarousel.astro";
@@ -32,7 +32,7 @@ import { withBase } from "../utils/url";
           </p>
         </div>
         <div class="max-w-lg w-full">
-          <Img src={homepage} class="w-full max-w-lg h-auto" />
+          <Img src={image5} class="w-full max-w-lg h-auto rounded-xl" />
         </div>
       </div>
     </div>
@@ -87,7 +87,12 @@ import { withBase } from "../utils/url";
             Free, online problems spanning various difficulties with detailed
             step-by-step explanations.
           </p>
-          <Button theme="primary" href={withBase("/resources/2025-26-math-carnival/problems/team-1/1/")}>
+          <Button
+            theme="primary"
+            href={withBase(
+              "/resources/2025-26-math-carnival/problems/team-1/1/",
+            )}
+          >
             View problems
           </Button>
         </div>
