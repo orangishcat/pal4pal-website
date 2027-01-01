@@ -12,73 +12,18 @@ import image11 from "../assets/events/image11.avif";
 import image12 from "../assets/events/image12.avif";
 import image13 from "../assets/events/image13.avif";
 
-export const donationSlides = [
-  {
-    image: image5,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image1,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image2,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image12,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image13,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image3,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image4,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image11,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image10,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image7,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image8,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image9,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
-  {
-    image: image6,
-    title: "Salvation Army Winter Holiday Drive",
-    description: ["Pal4Pal Officers Shopping for Holiday Gifts"],
-  },
+export const donationImages = [
+  image5,
+  image1,
+  image2,
+  image12,
+  image13,
+  image3,
+  image4,
+  image11,
+  image10,
+  image7,
+  image8,
+  image9,
+  image6,
 ];
-
-
-

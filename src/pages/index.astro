@@ -8,7 +8,7 @@ import aime from "../assets/aime.avif";
 import ImageCarousel from "../components/ImageCarousel.astro";
 
 import { volunteerSlides } from "../data/team";
-import { donationSlides } from "../data/events";
+import { donationImages } from "../data/events";
 import { withBase } from "../utils/url";
 ---
 
@@ -37,7 +37,7 @@ import { withBase } from "../utils/url";
       </div>
     </div>
     <div class="h-auto!" id="about">
-      <div class="w-full max-w-5xl py-16">
+      <div class="w-full py-16">
         <div class="flex flex-col place-items-center justify-center gap-4 p-6">
           <h2 class="text-3xl text-slate-900 font-bold text-center md:text-4xl">
             Driven by a group of students who are passionate about STEM
@@ -52,28 +52,31 @@ import { withBase } from "../utils/url";
       </div>
     </div>
     <div class="h-auto!">
-      <div class="w-full max-w-5xl py-16">
-        <div class="flex flex-col place-items-center justify-center gap-4 p-6">
+      <div class="w-full py-16">
+        <div class="flex flex-col place-items-center justify-center gap-4">
           <h2 class="text-3xl text-slate-900 font-bold text-center md:text-4xl">
             Giving Back To The Community
           </h2>
-          <ImageCarousel slides={donationSlides} label="donations" />
-          <p class="text-xl text-gray-900 max-w-3xl md:text-2xl">
-            For the past few years, Pal4Pal has been committed to giving back
-            through donations to various charitable causes. We have made a few
-            donations to the San Francisco Math Circle and the Alum Rock Union
-            Elementary School District. We have also donated toys this winter of
-            2026 to the Salvation Army headquarters in Boston, Northern
-            California, Southern California, and Nevada to support their annual
-            winter toy distribution events.
-            <br />
-            <br />
-            At Pal4Pal, we believe in the importance of supporting our
-            communities and providing essential resources to those in need. We
-            recognize that access to basic necessities is a fundamental
-            prerequisite for education, and that every student deserves the
-            opportunity to learn, grow, and thrive.
+          <p class="text-xl max-w-4xl py-4">
+            At Pal4Pal, we believe that supporting our communities and providing
+            essential resources to those in need is a fundamental prerequisite
+            for education, and that every student deserves the opportunity to
+            learn, grow, and thrive.
           </p>
+          <div class="px-16 py-12 rounded-xl my-8 bg-slate-200 text-center flex flex-col place-items-center justify-center">
+            <h3 class="text-2xl font-semibold text-slate-900 md:text-3xl mb-4">
+              Salvation Army Winter Holiday Drive
+            </h3>
+            <p class="text-lg font-medium text-slate-600">
+              Pal4Pal Officers Shopping for Holiday Gifts
+            </p>
+            <ImageCarousel
+              slides={donationImages}
+              label="donations"
+              perView={3}
+            />
+            <p class="text-xl text-gray-900 max-w-5xl md:text-2xl"></p>
+          </div>
         </div>
       </div>
     </div>
