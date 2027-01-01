@@ -2,6 +2,10 @@
 @import "./theme.css";
 @source "../../node_modules/flowbite/lib/esm/components/carousel";
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   @apply bg-background;
   font-family:
