@@ -17,6 +17,10 @@ iframe {
   @apply h-[60vh] w-full;
 }
 
+starlight-theme-select {
+  display: none;
+}
+
 .title-wrapper img {
   height: 1.5rem;
 }
