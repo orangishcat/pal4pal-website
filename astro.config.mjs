@@ -24,6 +24,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "Pal4Pal Education",
+      pagefind: false,
       logo: {
         src: "./src/assets/logo.avif",
         alt: "Pal4Pal Education",
